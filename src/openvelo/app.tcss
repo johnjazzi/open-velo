@@ -1,0 +1,325 @@
+/*
+ * OpenVelo — Main application styles
+ */
+
+Screen {
+    background: #0d1017;
+    color: #c8d6e5;
+}
+
+/* Dashboard 3-pane grid layout */
+DashboardScreen {
+    layout: grid;
+    grid-size: 3 2;
+    grid-columns: 1fr 2fr 1fr;
+    grid-rows: 1fr auto;
+}
+
+#pane-left {
+    column-span: 1;
+    row-span: 1;
+    border: solid #2e4057;
+    padding: 1;
+}
+
+#pane-center {
+    column-span: 1;
+    row-span: 1;
+    border: solid #2e4057;
+    padding: 1;
+}
+
+#pane-right {
+    column-span: 1;
+    row-span: 1;
+    border: solid #2e4057;
+    padding: 1;
+}
+
+#pane-bottom {
+    column-span: 3;
+    row-span: 1;
+    border: solid #2e4057;
+    padding: 0 1;
+    height: 5;
+}
+
+/* Section headers */
+.section-title {
+    text-style: bold;
+    color: #54a0ff;
+    padding-bottom: 1;
+}
+
+/* Metric display */
+.metric-value {
+    text-style: bold;
+    color: #feca57;
+}
+
+.metric-label {
+    color: #8395a7;
+}
+
+.metric-large {
+    text-style: bold;
+    color: #feca57;
+    height: 3;
+    content-align: center middle;
+}
+
+/* Status bar */
+#status-bar {
+    dock: bottom;
+    height: 1;
+    background: #1e272e;
+    color: #8395a7;
+}
+
+#status-bar .key {
+    color: #54a0ff;
+    text-style: bold;
+}
+
+/* Footer keybinding hints */
+Footer {
+    background: #1e272e;
+    color: #8395a7;
+}
+
+/* ============================================
+   Main Menu Screen
+   ============================================ */
+
+#menu-container {
+    width: 60;
+    margin-top: 2;
+    align: center middle;
+}
+
+#logo {
+    content-align: center middle;
+    text-style: bold;
+    color: #54a0ff;
+    height: 3;
+}
+
+#subtitle {
+    content-align: center middle;
+    color: #8395a7;
+    text-style: italic;
+}
+
+#device-status {
+    align: center middle;
+    height: 5;
+    padding: 1 0;
+}
+
+.device-item {
+    width: 12;
+    align: center middle;
+    padding: 0 1;
+}
+
+.device-label {
+    content-align: center middle;
+    color: #8395a7;
+    text-style: none;
+}
+
+#menu-buttons {
+    align: center middle;
+    height: 3;
+}
+
+#menu-buttons Button {
+    margin: 0 2;
+    min-width: 20;
+}
+
+#hint-text {
+    content-align: center middle;
+    color: #576574;
+}
+
+/* ============================================
+   Workout Select Screen
+   ============================================ */
+
+#workout-select-container {
+    width: 70;
+    margin-top: 1;
+}
+
+.workout-option {
+    border: solid #2e4057;
+    padding: 1 2;
+}
+
+.option-title {
+    text-style: bold;
+    color: #feca57;
+}
+
+.option-desc {
+    color: #8395a7;
+    padding-bottom: 1;
+}
+
+/* Metric display (legacy, kept for reference) */
+.power-number {
+    text-style: bold;
+    height: 3;
+    content-align: center middle;
+}
+
+#power-unit, #hr-unit, #cadence-unit {
+    content-align: center middle;
+    color: #8395a7;
+}
+
+#power-3s, #cadence-target, #hr-zone {
+    content-align: center middle;
+    color: #576574;
+}
+
+.hr-number {
+    text-style: bold;
+    height: 3;
+    content-align: center middle;
+}
+
+.cadence-number {
+    text-style: bold;
+    height: 3;
+    content-align: center middle;
+}
+
+/* Interval table */
+#interval-table {
+    padding-top: 1;
+}
+
+#interval-current {
+    color: #feca57;
+    text-style: bold;
+}
+
+#interval-upcoming-header {
+    color: #8395a7;
+    padding-top: 1;
+}
+
+#interval-upcoming {
+    color: #576574;
+}
+
+#interval-prev {
+    color: #2ecc71;
+    padding-top: 1;
+}
+
+/* Power curve */
+#power-curve-chart {
+    padding-top: 1;
+}
+
+/* Zone bar */
+#zone-bar-visual {
+    padding-top: 1;
+    min-height: 1;
+}
+
+#zone-bar-labels {
+    color: #8395a7;
+}
+
+#elapsed-display, #remaining-display {
+    color: #8395a7;
+}
+
+/* Elevation chart */
+#elevation-chart {
+    height: 5;
+    padding: 1 0;
+}
+
+/* Progress line */
+#progress-line {
+    padding: 1 0;
+}
+
+/* ============================================
+   Device Setup Screen
+   ============================================ */
+
+#device-container {
+    padding: 1 2;
+}
+
+#scan-header {
+    height: 3;
+    align: left middle;
+}
+
+#scan-header Static {
+    width: 1fr;
+}
+
+#scan-status {
+    color: #8395a7;
+    padding-bottom: 1;
+}
+
+#connected-list {
+    min-height: 3;
+    padding-bottom: 1;
+}
+
+.device-row {
+    height: 3;
+    align: left middle;
+}
+
+.device-row Label {
+    width: 1fr;
+}
+
+.connected-device {
+    color: #2ecc71;
+}
+
+.dim-text {
+    color: #576574;
+    text-style: italic;
+}
+
+/* ============================================
+   Modal Dialogs
+   ============================================ */
+
+#dialog {
+    width: 50;
+    border: solid #54a0ff;
+    background: #0d1017;
+    padding: 2;
+    margin-top: 8;
+}
+
+#dialog-prompt {
+    padding-bottom: 1;
+    color: #c8d6e5;
+}
+
+#dialog-input {
+    margin-bottom: 1;
+}
+
+#dialog-buttons {
+    align: right middle;
+}
+
+#dialog-buttons Button {
+    margin-left: 1;
+}
